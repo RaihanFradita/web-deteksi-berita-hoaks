@@ -1,0 +1,626 @@
+[
+  {
+    "id": 1,
+    "label": "Hoaks",
+    "text": "Minum air rebusan bawang putih campur jahe merah dan perasan jeruk nipis setiap pagi terbukti membunuh seluruh sel kanker dan melenyapkan virus berbahaya dalam tempo dua puluh empat jam tanpa bantuan medis."
+  },
+  {
+    "id": 2,
+    "label": "Fakta",
+    "text": "Kementerian Kesehatan Republik Indonesia mengimbau masyarakat untuk melengkapi dosis vaksinasi di fasilitas kesehatan terdekat guna meningkatkan kekebalan imunitas komunal terhadap infeksi menular."
+  },
+  {
+    "id": 3,
+    "label": "Hoaks",
+    "text": "Beredar pesan berantai bahwa pemerintah membagikan subsidi kuota internet gratis sebesar 150GB untuk seluruh nomor telepon. Cukup klik tautan berikut dan masukkan identitas KTP serta nomor rekening."
+  },
+  {
+    "id": 4,
+    "label": "Fakta",
+    "text": "Badan Meteorologi Klimatologi dan Geofisika merilis peringatan dini mengenai potensi hujan lebat disertai kilat dan angin kencang di beberapa wilayah pesisir barat Sumatra dan selatan Jawa."
+  },
+  {
+    "id": 5,
+    "label": "Hoaks",
+    "text": "Kabar mengejutkan bahwa memasukkan daun sirih dan air garam ke dalam mata dapat mengobati mata minus, katarak, dan rabun tua seketika menjadi normal kembali tanpa operasi dokter spesialis mata."
+  },
+  {
+    "id": 6,
+    "label": "Fakta",
+    "text": "Bank Indonesia mempertahankan suku bunga acuan BI 7-Day Reverse Repo Rate guna menjaga stabilitas nilai tukar rupiah dan mengendalikan ekspektasi inflasi nasional tetap berada dalam sasaran."
+  },
+  {
+    "id": 7,
+    "label": "Hoaks",
+    "text": "Ilmuwan rahasia membocorkan rekaman bahwa vaksin anak mengandung mikrocip radioaktif pelacak yang dirancang untuk mengendalikan pikiran manusia melalui frekuensi menara pemancar komunikasi seluler."
+  },
+  {
+    "id": 8,
+    "label": "Fakta",
+    "text": "Badan Pengawas Obat dan Makanan secara rutin melakukan pengujian laboratorium terhadap produk makanan dan minuman kemasan untuk memastikan kepatuhan standar keamanan dan kelayakan konsumsi."
+  },
+  {
+    "id": 9,
+    "label": "Hoaks",
+    "text": "Uang kertas baru pecahan seratus ribu ditarik serentak dari peredaran oleh otoritas keuangan karena dinyatakan tidak sah dan mengandung gambar tersembunyi yang berbahaya bagi kedaulatan negara."
+  },
+  {
+    "id": 10,
+    "label": "Fakta",
+    "text": "Kementerian Pendidikan Dasar dan Menengah menyalurkan bantuan Program Indonesia Pintar kepada jutaan siswa kurang mampu di berbagai penjuru tanah air untuk mencegah angka putus sekolah."
+  },
+  {
+    "id": 11,
+    "label": "Hoaks",
+    "text": "Menghirup uap minyak kayu putih mendidih dari panci selama sepuluh menit secara langsung dapat membersihkan paru-paru dari racun rokok dan mematikan mikroba berbahaya di saluran napas."
+  },
+  {
+    "id": 12,
+    "label": "Fakta",
+    "text": "Organisasi Kesehatan Dunia (WHO) menegaskan bahwa pola makan gizi seimbang, istirahat cukup, dan aktivitas fisik teratur adalah langkah kunci memperkuat ketahanan tubuh terhadap penyakit degeneratif."
+  },
+  {
+    "id": 13,
+    "label": "Hoaks",
+    "text": "Informasi darurat mengklaim gempa megathrust bermagnitudo sembilan koma delapan akan melanda pulau Jawa malam nanti pada pukul dua puluh tiga tepat, warga diminta segera keluar rumah."
+  },
+  {
+    "id": 14,
+    "label": "Fakta",
+    "text": "Pakar seismologi dari BMKG menegaskan bahwa hingga saat ini belum ada teknologi di dunia yang mampu memprediksi dengan tepat hari, tanggal, dan jam terjadinya peristiwa gempa bumi."
+  },
+  {
+    "id": 15,
+    "label": "Hoaks",
+    "text": "Pemerintah secara sepihak menghapus seluruh cuti bersama dan hari libur nasional mulai bulan depan, semua pegawai diwajibkan lembur tanpa kompensasi tambahan sesuai keputusan menteri."
+  },
+  {
+    "id": 16,
+    "label": "Fakta",
+    "text": "Surat Keputusan Bersama tiga menteri menetapkan daftar hari libur nasional dan cuti bersama tahun berjalan sebagai rujukan resmi bagi instansi pemerintah dan sektor swasta."
+  },
+  {
+    "id": 17,
+    "label": "Hoaks",
+    "text": "Makan mi instan bersamaan dengan cokelat batang akan menghasilkan racun arsenik yang dapat merusak dinding lambung dan menyebabkan kematian mendadak dalam hitungan menit."
+  },
+  {
+    "id": 18,
+    "label": "Fakta",
+    "text": "Dinas Ketahanan Pangan dan Pertanian mengimbau petani untuk menerapkan rotasi tanaman serta pemupukan berimbang guna menjaga kesuburan tanah dan mencegah ledakan populasi hama wereng."
+  },
+  {
+    "id": 19,
+    "label": "Hoaks",
+    "text": "Peringatan bahaya radiasi termal kosmik malam ini melewati atmosfer bumi, matikan semua gawai ponsel, laptop, dan cabut kabel charger agar terhindar dari ledakan radiasi nuklir luar angkasa."
+  },
+  {
+    "id": 20,
+    "label": "Fakta",
+    "text": "Lembaga Penerbangan dan Antariksa Nasional (BRIN) menjelaskan fenomena hujan meteor dapat disaksikan dengan mata telanjang di langit malam yang cerah dan tidak membahayakan keselamatan penduduk."
+  },
+  {
+    "id": 21,
+    "label": "Hoaks",
+    "text": "Ditemukan cacing pita raksasa di dalam kaleng sarden merek ternama impor, seluruh warga diminta membuang kaleng sarden karena mengandung jutaan larva parasit pemakan daging."
+  },
+  {
+    "id": 22,
+    "label": "Fakta",
+    "text": "Kementerian Perhubungan melakukan inspeksi kelaikan jalan (ramp check) pada armada bus antar kota antar provinsi demi keselamatan para pemudik menjelang arus mudik lebaran."
+  },
+  {
+    "id": 23,
+    "label": "Hoaks",
+    "text": "Pendaftaran bantuan tunai langsung lima juta rupiah tanpa syarat dari istana negara, cukup daftarkan nomor rekening dan nomor PIN ATM pada formulir online tidak resmi ini."
+  },
+  {
+    "id": 24,
+    "label": "Fakta",
+    "text": "Kementerian Sosial menegaskan seluruh pendaftaran program bantuan sosial pemerintah dilakukan melalui kanal resmi aplikasi Cek Bansos dan koordinasi kelurahan setempat."
+  },
+  {
+    "id": 25,
+    "label": "Hoaks",
+    "text": "Menempelkan koyo cabe pada telapak kaki setiap malam sebelum tidur terbukti menarik racun logam berat dan lemak jenuh keluar dari pori-pori tubuh sampai menghitam."
+  },
+  {
+    "id": 26,
+    "label": "Fakta",
+    "text": "Rumah Sakit Umum Daerah menambah kapasitas ruang rawat inap dan fasilitas unit perawatan intensif untuk meningkatkan mutu layanan medis kepada para pasien gawat darurat."
+  },
+  {
+    "id": 27,
+    "label": "Hoaks",
+    "text": "Rekaman audio mengeklaim udara di kota besar telah dicemari zat kimia berbahaya oleh pesawat misterius, warga disarankan mengoleskan pasta gigi di hidung sebelum bepergian."
+  },
+  {
+    "id": 28,
+    "label": "Fakta",
+    "text": "Dinas Lingkungan Hidup memantau Indeks Standar Pencemar Udara (ISPU) secara berkala dan menyarankan penggunaan masker bagi kelompok rentan jika konsentrasi partikulat meningkat."
+  },
+  {
+    "id": 29,
+    "label": "Hoaks",
+    "text": "Undian berhadiah mobil mewah mengatasnamakan Badan Usaha Milik Negara, pemenang diminta segera mentransfer biaya administrasi pengurusan STNK ke nomor rekening perorangan."
+  },
+  {
+    "id": 30,
+    "label": "Fakta",
+    "text": "Satuan Tugas Pemberantasan Aktivitas Keuangan Ilegal mengingatkan warga untuk selalu waspada terhadap penipuan undian palsu dan platform pinjaman daring tidak berizin OJK."
+  },
+  {
+    "id": 31,
+    "label": "Hoaks",
+    "text": "Klaim sensasional meminum campuran soda dan susu kental manis setiap sore mampu membersihkan paru-paru kotor serta mengobati flek kronis dalam waktu singkat tanpa resep dokter."
+  },
+  {
+    "id": 32,
+    "label": "Fakta",
+    "text": "Dokter spesialis paru menegaskan pengobatan tuberkulosis memerlukan konsumsi obat anti-tuberkulosis secara teratur selama minimal enam bulan di bawah pengawasan tenaga kesehatan."
+  },
+  {
+    "id": 33,
+    "label": "Hoaks",
+    "text": "Beredar video bahwa barcode pada bungkus produk makanan instan adalah simbol rahasia yang menentukan apakah makanan tersebut mengandung zat pengubah DNA manusia."
+  },
+  {
+    "id": 34,
+    "label": "Fakta",
+    "text": "Barcode pada kemasan produk makanan berfungsi sebagai kode identifikasi standar internasional yang memudahkan pencatatan inventaris dan transaksi kasir dalam perdagangan retail."
+  },
+  {
+    "id": 35,
+    "label": "Hoaks",
+    "text": "Menelan biji pepaya mentah sebanyak satu genggam setiap hari diklaim sanggup membakar lemak perut hingga lima kilogram per minggu tanpa perlu olahraga dan diet seimbang."
+  },
+  {
+    "id": 36,
+    "label": "Fakta",
+    "text": "Kementerian Pertanian mendorong diversifikasi pangan lokal berbasis singkong, ubi jalar, dan sagu guna memperkuat ketahanan pangan nasional di tengah perubahan iklim global."
+  },
+  {
+    "id": 37,
+    "label": "Hoaks",
+    "text": "Pemberitahuan tilang elektronik dikirim melalui file dokumen aplikasi berekstensi APK di pesan chat, penerima diminta menginstal berkas untuk melihat foto pelanggaran lalu lintas."
+  },
+  {
+    "id": 38,
+    "label": "Fakta",
+    "text": "Korps Lalu Lintas Kepolisian RI menegaskan surat konfirmasi tilang elektronik resmi dikirim melalui pos ke alamat pemilik kendaraan atau melalui sistem website terverifikasi."
+  },
+  {
+    "id": 39,
+    "label": "Hoaks",
+    "text": "Gelombang panas ekstrem bersuhu tujuh puluh derajat celcius akan melanda Indonesia siang ini, masyarakat dilarang keluar rumah karena aspal jalanan akan meleleh spontan."
+  },
+  {
+    "id": 40,
+    "label": "Fakta",
+    "text": "Suhu maksimum harian di Indonesia umumnya berkisar antara tiga puluh satu hingga tiga puluh enam derajat celcius akibat gerak semu matahari dan tutupan awan yang minim."
+  },
+  {
+    "id": 41,
+    "label": "Hoaks",
+    "text": "Meneteskan air perasan jeruk nipis ke layar ponsel dapat membersihkan kaca layar dan melipatgandakan kecepatan koneksi internet sinyal 4G menjadi 5G seketika."
+  },
+  {
+    "id": 42,
+    "label": "Fakta",
+    "text": "Penyedia layanan telekomunikasi terus memperluas jaringan serat optik dan menara BTS di wilayah terpencil untuk meningkatkan akses internet cepat bagi masyarakat luas."
+  },
+  {
+    "id": 43,
+    "label": "Hoaks",
+    "text": "Telur ayam yang cangkangnya kasar berbintik-bintik adalah telur sintesis berbahan karet dan lilin berbahaya buatan pabrik asing yang beredar bebas di pasar tradisional."
+  },
+  {
+    "id": 44,
+    "label": "Fakta",
+    "text": "Kementerian Perdagangan bersama Satgas Pangan terus memantau stabilitas pasokan dan harga bahan pokok seperti beras, minyak goreng, dan telur ayam menjelang hari raya."
+  },
+  {
+    "id": 45,
+    "label": "Hoaks",
+    "text": "Klaim air mineral kemasan berasa manis mengandung zat adiktif berbahaya yang menyebabkan ketergantungan saraf otak pada anak-anak jika dikonsumsi terus-menerus."
+  },
+  {
+    "id": 46,
+    "label": "Fakta",
+    "text": "Air minum dalam kemasan yang beredar legal telah mengantongi sertifikat Standar Nasional Indonesia (SNI) serta izin edar dari Badan Pengawas Obat dan Makanan."
+  },
+  {
+    "id": 47,
+    "label": "Hoaks",
+    "text": "Jika terkena serangan jantung mendadak, batuklah sekeras-kerasnya berulang kali tanpa henti karena hal tersebut dapat memompa oksigen kembali ke otak dan menyelamatkan nyawa."
+  },
+  {
+    "id": 48,
+    "label": "Fakta",
+    "text": "Perhimpunan Dokter Spesialis Kardiovaskular Indonesia menganjurkan pertolongan pertama serangan jantung adalah segera menghubungi ambulans darurat dan menempatkan pasien pada posisi nyaman."
+  },
+  {
+    "id": 49,
+    "label": "Hoaks",
+    "text": "Kabar burung bahwa seluruh nasabah perbankan swasta akan dikenakan potongan saldo otomatis sebesar dua ratus ribu setiap bulan untuk kas dana pemilu serentak."
+  },
+  {
+    "id": 50,
+    "label": "Fakta",
+    "text": "Otoritas Jasa Keuangan memastikan dana simpanan masyarakat di perbankan terjamin keamanannya dan dilindungi oleh Lembaga Penjamin Simpanan sesuai ketentuan undang-undang."
+  },
+  {
+    "id": 51,
+    "label": "Hoaks",
+    "text": "Makan buah nangka bersamaan dengan minum kopi panas memicu ledakan gas beracun di lambung yang dapat mengakibatkan pembuluh darah pecah secara spontan."
+  },
+  {
+    "id": 52,
+    "label": "Fakta",
+    "text": "Kementerian Kelautan dan Perikanan mengampanyekan gerakan gemar makan ikan guna mendukung pemenuhan protein hewani masyarakat serta mencegah kasus tengkes (stunting) pada balita."
+  },
+  {
+    "id": 53,
+    "label": "Hoaks",
+    "text": "Siaran darurat mengklaim jaringan listrik seluruh provinsi akan padam total selama satu pekan penuh karena gardu induk utama meledak terbakar akibat serangan siber."
+  },
+  {
+    "id": 54,
+    "label": "Fakta",
+    "text": "PT PLN (Persero) menyiagakan ribuan personel dan posko pelayanan keandalan listrik guna mengamankan pasokan daya listrik selama periode libur panjang akhir tahun."
+  },
+  {
+    "id": 55,
+    "label": "Hoaks",
+    "text": "Menghangatkan nasi di rice cooker lebih dari dua jam mengubah karbohidrat menjadi zat plastik berbahaya yang menjadi pemicu utama diabetes dan komplikasi ginjal."
+  },
+  {
+    "id": 56,
+    "label": "Fakta",
+    "text": "Kementerian Energi dan Sumber Daya Mineral terus mendorong transisi energi menuju sumber energi baru terbarukan seperti pembangkit listrik tenaga surya dan bayu."
+  },
+  {
+    "id": 57,
+    "label": "Hoaks",
+    "text": "Pesan berantai peringatan virus flu burung jenis baru menyebar cepat lewat uang koin logam, masyarakat disarankan mensterilkan uang receh dengan air keras."
+  },
+  {
+    "id": 58,
+    "label": "Fakta",
+    "text": "Badan Pusat Statistik mencatat pertumbuhan ekonomi Indonesia pada kuartal berjalan didorong oleh konsumsi rumah tangga yang solid serta kinerja ekspor komoditas unggulan."
+  },
+  {
+    "id": 59,
+    "label": "Hoaks",
+    "text": "Penggunaan pasta gigi berfluorida disebut sebagai strategi rahasia untuk merusak kelenjar pineal manusia agar manusia kehilangan daya nalar kritis dan kreativitasnya."
+  },
+  {
+    "id": 60,
+    "label": "Fakta",
+    "text": "Persatuan Dokter Gigi Indonesia menegaskan kandungan fluorida dalam pasta gigi bermanfaat penting untuk memperkuat lapisan enamel gigi dan mencegah karies pada anak maupun dewasa."
+  },
+  {
+    "id": 61,
+    "label": "Hoaks",
+    "text": "8 Duolingo Brasil & $& @DuolingoBr... -6jam f7 :\n0 0 (J Diterjemahkan dari Portugis Tampilkan yang asli\nh aduh takut banget sama pemadaman listrik, aku harus\n\ntidur bareng istrimu hari ini\n\nPp / ' 3\n \nA\n 3088 1122k OK hek [QA AB",
+    "source": "raw_images/hoaks/FB_IMG_1794917321501.jpg"
+  },
+  {
+    "id": 62,
+    "label": "Hoaks",
+    "text": "N f=) LS\nSe ap,\nMU, -\nBAWA \nR= 4 *\n DPR BENNY HARMAN \\\n TOLAK KORUPTOR\nDIHUKUM MATI: HUKUM\n9 \nKORUPTOR JUGA INGIN\nDIROD*K",
+    "source": "raw_images/hoaks/FB_IMG_1795077565093.jpg"
+  },
+  {
+    "id": 63,
+    "label": "Hoaks",
+    "text": "1% g\nTerungkap! Gara-Gara Ucapan\nKamu ganteng bngt mas anda\nKota Probolinggo\nPelanggan MiChat\nSumber : Rapelaziza Bangun Alamsy - beritajatim.com",
+    "source": "raw_images/hoaks/FB_IMG_1795077715652.jpg"
+  },
+  {
+    "id": 64,
+    "label": "Hoaks",
+    "text": "bal Eh\n(ole) i 86 la\nLaca es) if @ ae\n07/04/23 22:38:12 = 7/A% road et\n2319-CRM, BCA KALIURANG Al IA s Con” EL wo\nRite at i) ) pa Bat\nKE BANK; 002 - BRI MAAN AA oY of oo\nASI. i 43400i008251502 / 18 owt SPL\nes nf { WL / 1] LAL \\\nre. A RENN\n4 ya\n\"VIRAL! Baru Injakkan Kaki di\nJogja, Turis Asing Malah Jadikan\nBukti give away Sebagai Tato\nPermanen!\"\nma",
+    "source": "raw_images/hoaks/FB_IMG_1795079268576.jpg"
+  },
+  {
+    "id": 65,
+    "label": "Hoaks",
+    "text": "or TT —— ad - \nVie “, \\ 1 FE\nCIE Ce ae ke\n \nI ; A y I —\n2 w /\nVani A ERE\nLemparTimpaNews JERS\nEKSPRESI KIM JONG UN SAAT MELIHAT PATUNG\nDIRINYA BUATAN SENIMAN LOKAL JADI SOROTAN",
+    "source": "raw_images/hoaks/FB_IMG_1795079337157.jpg"
+  },
+  {
+    "id": 66,
+    "label": "Hoaks",
+    "text": "ND” aan\n- AZ NZ, 3 < Sol\nHans oe\nWT ma\n\\ ee ta. a btr =\nE ZN\n> 2 7 ny maa, =\n4 ! A A 50, ed -\n 4 Wad: are\n& Diluar Predi ks AA Pl\nPedagang Kaki Lima di &\nAceh ini Sudah\nAda ORIS-nya",
+    "source": "raw_images/hoaks/FB_IMG_1795079404448.jpg"
+  },
+  {
+    "id": 67,
+    "label": "Hoaks",
+    "text": "Ganjar Bahagia Indonesia Batal\nJadi Tuan Rumah Piala Dunia\nU-20\nkumparanNEWS \n30 Maret 2023 12:29 . waktu baca 2 menit\n: Jf : Ce -\n> -\nwe\nFa 1 Ng\nj Ba 7 > WW 3 b ka a\nA 1 - :\n: / v. Py < \\\ny 4 oe We 4 TN\n— -— A ci @ Perbesar pb\n“aa Ga",
+    "source": "raw_images/hoaks/FB_IMG_1795079587129.jpg"
+  },
+  {
+    "id": 68,
+    "label": "Hoaks",
+    "text": "ER pa” Madi, > ee pa\n3 2 » UG Qo > PIN\nTmPA fe, rT . N 3 y. \nA 7 3 NA 2) / 9 \\\n STEKSI R= i A » ae — \\\nSo A FER — \\\n3 Ya o* 2 NE - 1 : )\n“ Sa Mai ali Ala\n1 En bf { \\J fl\n1D “hf rf AB es J BE ) ) N 3 8\nAOCINEL Sv 0\n Man YP\n sa 7 P\nMn Wi E. h\naj in A 7 JN WB) \ni ” 14 8\n8 h \\. AP EB\n\\ = =) Na. : Lp yA Pp\nPp A ¥ 4 ; =\nTIMPA\n— — A —m—\nTEKS",
+    "source": "raw_images/hoaks/FB_IMG_1795079749722.jpg"
+  },
+  {
+    "id": 69,
+    "label": "Hoaks",
+    "text": ": 3\n\n£ \\ 4 A\n\n1-3\" 1 (RR\n\nCN 4 a WE\n\n Suami Dikasih Istri\n\n\" Spek Bidadari tapi -\nSelingkuh Dengan \nCewek Mirip Penyanyi \n\nFOLLOW AKUN LOKAL KAMI J e pan g\n 0",
+    "source": "raw_images/hoaks/FB_IMG_1795079768700.jpg"
+  },
+  {
+    "id": 70,
+    "label": "Hoaks",
+    "text": "\"WARY NESE ——\nWarm - me ry ig yi J\nE g yo v of , =\n3 AC 2 \\ 7 Obi\nWa 5 a Ld d\nWN. Vg & > A Uh\ny : 3 Ds\n2 SAY Me A\n: A) x k\nB= Pd\n2 YA nd, 5 > of Pe\n\\ U NN x Pa ) j 6\nFomo Boleh, Goblok Jangan!\nPersiapan Cuma Modal\nUang Seratus jutaan , Dua\nPendaki Wanita Menjadi\nLontong Di Gunung Kembang",
+    "source": "raw_images/hoaks/FB_IMG_1795079910316.jpg"
+  },
+  {
+    "id": 71,
+    "label": "Hoaks",
+    "text": "mp, komunitas pecinta wanita cantik dewasa area J\n 25 kota malang dan sekitarnya\n: 6 Jsmin Jane : 16h : @\ncari Cwo yang bisa di ajak bangun keluarga\nbareng?\nmT EP ET ay\n- &\n> \n4 \\ 4\n: -r\ndo 1k Q221 £19 Ca",
+    "source": "raw_images/hoaks/FB_IMG_1795079994134.jpg"
+  },
+  {
+    "id": 72,
+    "label": "Hoaks",
+    "text": "“ip\n25% NG /\n3 4 OR) IE \\ N BW\nLE $ SRT =.\n4 “7 iy w\n \niil 3 .\nKI 2\nG@: w= bowl\nMETA AKUI TERIMA PERINTAH\nKOMDIGI BLOKIR, KONTEN C9\nHINGGA [LELUED, (ETT\nTENE PEMERINTAF\n melihatindonesia.id [£] Melihat Indonesia BD Melihat Indonesia TV Jd melihatindonesia id",
+    "source": "raw_images/hoaks/FB_IMG_1795080096491.jpg"
+  },
+  {
+    "id": 73,
+    "label": "Hoaks",
+    "text": "Hod : IN Dn / \n> J idl o BY Ry :\nil & oy a /\n= Be ied Jl\nSV NG al Ii g « \n—-—\n> \n“4d Y — I = & \"\n> 7 Ras i 1 Kal HB\nWG 7 + Wy\nBEFORE MAS .\nAFTER \\)\ni ee 9 /\nKARENA MERASA DIA DEKAT DENGAN BRANL\nPRA ASYANL PERINDAYAN INI MEMANFAATKAN\nPELUANG TERSEBUT YANG DARI AWADNYA\nSEORANGIDUKUNIKINIIMEMBUKAYSIIYANDIPISANG\nKEJUIDINISRAE LE\n@okdislami 3 @) @ 00000",
+    "source": "raw_images/hoaks/FB_IMG_1795080547807.jpg"
+  },
+  {
+    "id": 74,
+    "label": "Hoaks",
+    "text": "-\n.— UTUSAN DAJJAL ?\n« 36.09\nA .\nA HEAD TO HEAD GURU GEMBUL vs «+e\nww» PRABOWO : Mengapa Mengobrak Abrik\nIndonesia\nGEMBULIKUM [>19jt 1 hlalu",
+    "source": "raw_images/hoaks/FB_IMG_1795080602107.jpg"
+  },
+  {
+    "id": 75,
+    "label": "Hoaks",
+    "text": "= / - Mn\na 4 »\nN :\na i\nwe Pd\nY. J /\nke Lana [J\nWakil PM Malaysia: Kami Ikhlas \nBantu Padamkan Karhutla RI,\ntetapi disuruh salto 10x\nTidak dapat bicara WhatsApp saja",
+    "source": "raw_images/hoaks/FB_IMG_1795080654859.jpg"
+  },
+  {
+    "id": 76,
+    "label": "Hoaks",
+    "text": "hal \nMNT \na Ka 3 9\n8 4 nh ml\nJ £ [3 gt 2 \\\ni 1 Sa la dk\nLL =)\n5 3\n4 N 7 Vi\nCafe A 3 ja\nSumber Foto: Tutur . - «\nDinas Pendidikan Malang\nluruskan informasi yang\nberedar, tegaskan: 4\n——— LIPUTANTIMES ———",
+    "source": "raw_images/hoaks/FB_IMG_1795928321681.jpg"
+  },
+  {
+    "id": 77,
+    "label": "Hoaks",
+    "text": "TIMPA\nA \nTEKS. mv\nNASIB RUPIAH DI AWAL MASA JABATAN\n5 PS SBY\nSY 20 Okt 2004 - 20 Okt 2006 3\nYi Rp9.078 — Rp9.220\nes Jokowi\n 20 Okt 2014 - 20 Okt 2016 2\nUM Rp12.041 —> Rp12.999\ng- Prabowo\nWA 18 Okt 2024 - 20 Okt 2026 7\nI Rp15.466 —> Rp10.000 Calida\nf Timpakan TV News Oo TimpakKan TV cf @timpakan tv",
+    "source": "raw_images/hoaks/FB_IMG_1795928454102.jpg"
+  },
+  {
+    "id": 78,
+    "label": "Hoaks",
+    "text": "IBANBENSE/\nTL Cr Ca Em Ben hy EAT NA SA WA FAK. A\nLT Tre IE\n I \n> (0\n<i - \nOe = al\nIPA =: re SE J «7\nar BOS eg\nDa NNT \\ NP init\nGal R 1 TE 2 4\n— ay ; wit Ry) \nTRAE ThE RSA \\ = NY wil\nKafana VE UN\nLi aa aa Tenan\nSi aa SS USE Fa, KE\n: 2 Sd : I=\" Pp\n= EUR :\nGedung Kopaes ini dimural menjadi\nmahakarya terbaik persembahan untuk\nOrang nomor satu di bumi indonesia\nTimpa teks hari ini",
+    "source": "raw_images/hoaks/FB_IMG_1795928547566.jpg"
+  },
+  {
+    "id": 79,
+    "label": "Hoaks",
+    "text": "Lo - 3\n(SV —\nWl ai\nAf 2\nXK ry\nNE . y re =} dB\nmens 1D “LA da nA\n- NI \\ w= SL\nPp” j i EY A's\nGe Sa LQ } \\ RTL\n= =\nPRIA INI VIRAL KARENA MENGAKU\nMENGIDAP \"JOMOKPHOBIA', TAKUT\nBERTEMU ORANG JOMOK DAN\nHANYA MAU BERTEMAN DENGAN\nORANG NORMAL",
+    "source": "raw_images/hoaks/FB_IMG_1795928647590.jpg"
+  },
+  {
+    "id": 80,
+    "label": "Hoaks",
+    "text": "vi poss De\n: i Ma —— am\n; Ce\n — I\n \n: ’ Sor Ea\nNa LW\n 0 Cs TT. BE »\n4 (ail vo BOF X\n- RW\n= = oF 3\nSS = ——Aa gh a Bl\n- EK Ny\n“ we Ea May” KOMPAS.com Bil\n= 2\npe Polisi Berhasil Menangkap Pelaku\nB= dan Semua Anggota Keluarga\nPelaku Bullying di Malang\n KOMPAS.COM/MIFTAHUL HUDA",
+    "source": "raw_images/hoaks/FB_IMG_1795928760626.jpg"
+  },
+  {
+    "id": 81,
+    "label": "Hoaks",
+    "text": "IR\n* yw & NN '\n& MN ! a\nAACE\no (Tie id\nki 1 py v\n Mba. ae { a) an\nSANG dB a\n Weds \"4\nCERDAS \nWANITA KULIT PUTIH BERUSIA 61\nTAHUN MENERIMA TANGAN DARI\nDONOR KULIT HIT4M: \"SAYA\nSANGAT BERTERIMA KASIH SEKALI\"",
+    "source": "raw_images/hoaks/FB_IMG_1795929924028.jpg"
+  },
+  {
+    "id": 82,
+    "label": "Hoaks",
+    "text": "= Moo @Estrella Galicla-00- EstretlaGallda 0 once EER RE uaisport [= @ ay ==\nran 7 5 ninetapp 2riello.. — Unip\npor TETIM , Namen MiNetApp Lenow:\napne TO rE /) = ipol /7 audi spore ZYN\nMe 1\n= by oo SER STM gg\nnpg! na aa JAN 2riello,,\n& & ranges AT an 2 Unipol\nwey 5 oN : * Aizp,\nSs rer SG an\nS 5 =\n. 0 HUKUM MATI £) nnd\nGR PEMBULLY SB 5\n#Justi ; yi DD\nusticeforSilva PF",
+    "source": "raw_images/hoaks/FB_IMG_1795929958977.jpg"
+  },
+  {
+    "id": 83,
+    "label": "Hoaks",
+    "text": "gp a\nNo Zz B mn\nASSEN oN\nge. 5 A\nPed\nEMT F rs V\n3 N Pb Sl 3 Wi 7\n, = 4) Q) ; EN Hy) 13!\nNA. Ap / gs (0 NG £ “al\n/ — 7 p. & == \\ Jud =\nUSAI MAKAN DAN PELAYAN BERI TAHU\nTOTALNYA PENGUNJUNG INI MINTA BARTER\nMAKANAN DENGAN KORAN.\n\"KAK AKU INI KAN PENGEPUL\nHARGA SEKARANG 6 RB/KG LOH\nBOLEH BARTER DONG\"",
+    "source": "raw_images/hoaks/FB_IMG_1795930062700.jpg"
+  },
+  {
+    "id": 84,
+    "label": "Hoaks",
+    "text": "fi\nAN == \nJ ST, N ah\ny NP\nia! i sx ORR Bi\nUMP YOGYAKARTA RESMI NAIK\n150 PERSEN, BERTAMBAH DARI\nRP2,417 JUTA JADI RP6.043 JUTA\nMULAI BULAN JANUARI.",
+    "source": "raw_images/hoaks/FB_IMG_1795930271407.jpg"
+  },
+  {
+    "id": 85,
+    "label": "Hoaks",
+    "text": "9 78! RWAYS\n4 =A\nTINGGAL DI BANDUNG, SANDY\nWALSH UNGKAP BERAT MENAHAN\nGODAAN NASI GORENG\nczy",
+    "source": "raw_images/hoaks/FB_IMG_1795930676759.jpg"
+  },
+  {
+    "id": 86,
+    "label": "Hoaks",
+    "text": "1 .... J) A “8.\nBY ) res : = DKITANF Cas\nSASS — =. TT ap\noc » Sl a\n= = al\n- = AN NT => >\n= 2 —\noA ; = S\nxz = = = N =\nAN SNS\n— YANG\nCHIP MERAH PUTIH RI\nBedah Spek Chip Merah Putih Buatan\nRI, Pakai Teknologi “6 Nm 32-bit.\nrakitan.com rakitan.com www.rakitan.com SEs\n(SO) rakitancomputer (5) rakitancompugas (G rakitancomputer EEE:",
+    "source": "raw_images/hoaks/IMG_20261119_163526.jpg"
+  },
+  {
+    "id": 87,
+    "label": "Hoaks",
+    "text": "ca < EY . mutan ll -\n\nSE Gi\n\n- ni PP.\n\n= LY oy : y -\n\n— we oi OQ oven. 10 :\n\ni \"> Osis Qa S227 Dims [A\npJ1ee[1p] Janji 19 Juta Lapangan\nPekerjaan, Gibran: Saya mau main\nGTA VI dulu",
+    "source": "raw_images/hoaks/IMG_20261129_162416.jpg"
+  },
+  {
+    "id": 88,
+    "label": "Fakta",
+    "text": "3 Duolingo Brasil &¥ & @DuolingoBr... -6jam f7 :\n 0 f2 Diterjemahkan dari Portugis - Tampilkan yang asli\n aduh takut banget sama pemadaman listrik, aku harus\ntidur lebih awal hari ini\nONO.\n 3088 1122k CQ 13K i 612k [oS",
+    "source": "raw_images/fakta/FB_IMG_1794917331349.jpg"
+  },
+  {
+    "id": 89,
+    "label": "Fakta",
+    "text": "\\. Ihe\nTerungkap! Gara-Gara Ucapan\n\\ K, 11:4 Janda\nKota Probolinggo Dib*nuh\nPelanggan MiChat",
+    "source": "raw_images/fakta/FB_IMG_1795077766797.jpg"
+  },
+  {
+    "id": 90,
+    "label": "Fakta",
+    "text": ". .... ) A “9\n“IL MSE cers\nBo” = - = . Ad, ga —\nNY - AJ\n- = od\n= z= - — SY o>\nee AN ATURAN NE\nSON AY, ANN. —\nCHIP MERAH PUTIH RI\nBedah Spek Chip Merah Putih Buatan\nRI, Pakai Teknologi 130 Nm 32-bit.\n@ rakitan.com rakitan.com www.rakitan.com SEs\n(O) rakitancomputer (5) rakitancompugas (SG rakitancomputer EA fa:",
+    "source": "raw_images/fakta/FB_IMG_1795078199583.jpg"
+  },
+  {
+    "id": 91,
+    "label": "Fakta",
+    "text": "of :\nI” 4 PRP aa\n“ i wl : sen.\nacs LL oo Ae!\n07/04/23 22:38:12 177A onta BEP\n1319-CRM BCA KALIURANG 4 Tf Ol “ oH A\nNO. URUT: 9434 / ALE “i os oh ate!\nKE Da : 002 - BRI / (Mon AA ag a “ag\ni css: 1 A PY\naN Sh ete\nMux. MENDUKUNG GO GREEK 7 / iy Wie\n: AR rR Ne 1 4 fa Na\noi i BT \\\nEo AN NN J 3 A 1 \\ \\\nps CEE\n\"VIRAL! Baru Injakkan Kaki di\nJogja, Turis Asing Malah Jadikan\nBukti Kena 'Scam' Sebagai Tato\nPermanen!\"\n———",
+    "source": "raw_images/fakta/FB_IMG_1795079307327.jpg"
+  },
+  {
+    "id": 92,
+    "label": "Fakta",
+    "text": "= S Np,\nWry 4 a WN XE .\n) x Fw\nEe.\n¥ Spy\nKn =r J)\n& [ERS\nDiluar Prediks wa :\nPengemis di \nAceh ini Sudah\nAda QRIS-nya",
+    "source": "raw_images/fakta/FB_IMG_1795079409246.jpg"
+  },
+  {
+    "id": 93,
+    "label": "Fakta",
+    "text": "Ganjar Kecewa Indonesia Batal\nJadi Tuan Rumah Piala Dunia\nU-20\nkumparanNEWS &\n30 Maret 2023 12:29 WIB - waktu baca 2 menit\n{> Ikuti kumparan di Google \n/\nA 1 5 — A -— - pa\nJ .\nA my\ny 4 = CRE AN\n- dl Ps] @ Perbesar\nof 17 8 ww",
+    "source": "raw_images/fakta/FB_IMG_1795079601092.jpg"
+  },
+  {
+    "id": 94,
+    "label": "Fakta",
+    "text": "ay, Rp\n Fe ¥4 \n a\nOF HEART\nATTACK\nON VALENTINE'S DAY",
+    "source": "raw_images/fakta/FB_IMG_1795079745914.jpg"
+  },
+  {
+    "id": 95,
+    "label": "Fakta",
+    "text": "—-. \"—ARN.Y BUI ——\n- WA We. me aa 5k I J\n29% FPL OW ‘ \n\n= z 4 NN. W. y /\n\n=! 2 jl 4 1 > [ \n\\ & : A d\na NG - > v mn\nAA \\ ag\nFomo Boleh, Goblok Jangan!\nPersiapan Cuma Modal\nTemplate CapCut, Dua\nPendaki Wanita Menjadi\nKebab Di Gunung Kembang",
+    "source": "raw_images/fakta/FB_IMG_1795079953306.jpg"
+  },
+  {
+    "id": 96,
+    "label": "Fakta",
+    "text": "sasa) Waria depok-bogor : Gabung ...\nLy Jsmin Jane - 1 hr - @\ncari cwo yang bisa di ajak jumatan\nbareng?\nJI kB NY\nJat \\ /\n2 2\n: \n— — — 1 -\ni) Suka Q Komentar DD Bagikan",
+    "source": "raw_images/fakta/FB_IMG_1795080008376.jpg"
+  },
+  {
+    "id": 97,
+    "label": "Fakta",
+    "text": "22x NG /\n: NAD\n 2 4 : 2\nna rn q\nIl m \"i\nrR :\nGG Les bow\nMETA AKUI TERIMA PERINTAH\nKOMDIGI BLOKIR KONTEN DEMO\nHINGGA KARHUTLA, TAPI\nDIBANTAH PEMERINTAH\nOC) melihatindonesia.id €9 Melihat Indonesia EB Melihat Indonesia TV ¢J* melihatindonesia. id",
+    "source": "raw_images/fakta/FB_IMG_1795080113631.jpg"
+  },
+  {
+    "id": 98,
+    "label": "Fakta",
+    "text": "SEER 2 $C «atl\nmen Sot 24 Bb di vd RN. 9; 1 \\\ni o J $ ar RU\n7 \" . ; Gg — oss\nad a ob nl <<\nLl. - \"AFTER\n \nKARENA MERASA INDIA DEKAT DENGAN ISRAEL\nUNTUK MENGHANGURKAN SEMUA RUMAH\nYANG ADA DI GAZA. DAN HARI INI\nDIA MEMINTA MAAF KE PUBLIK KARENA\nRESTORANNYA SEPI DAN MENDEKATI BANGKRUT\neam 608 00000",
+    "source": "raw_images/fakta/FB_IMG_1795080553295.jpg"
+  },
+  {
+    "id": 99,
+    "label": "Fakta",
+    "text": ") > A\n\n -\n\n(ET h “1\n- ’\n\nKOMPAS.com\nWakil PM Malaysia: Kami Ikhlas Lia\n\nBantu Padamkan Karhutla RI,\n\ntetapi Tak Direspons\n\n( ) BERNAMA",
+    "source": "raw_images/fakta/FB_IMG_1795080677898.jpg"
+  },
+  {
+    "id": 100,
+    "label": "Fakta",
+    "text": "a Se neo AEN\npr (SS A CX\noF A\n$ La pu ) Faigle\nM4 = nd \nSIE [CE 9502\nEe : Ag, N a\nRe, == =)\nSumber Foto: Tutur 1\nDinas Pendidikan Malang\n [J]\nluruskan informasi yang\nberedar, tegaskan: 4 pelaku\n——— LIPUTANTIMES ————",
+    "source": "raw_images/fakta/FB_IMG_1795928398180.jpg"
+  },
+  {
+    "id": 101,
+    "label": "Fakta",
+    "text": "TV)\nNASIB RUPIAH DI AWAL MASA JABATAN\n5 EX\n7S, i\n£5 20 Okt 2004 - 20 Okt 2006\nYi Rp9.078 —> Rp9.220 1.5%\n=x Jokowi\nUm. 20 Okt 2014 - 20 Okt 2016 0\nUB Rp12.041 —> Rp12.999\ng- Prabowo\nWA 18 Okt 2024 - 20 Okt 2026\nz Rp15.466 —> Rp18.006 “14,190\n$f Padang TV News 3 Padang TV oJ @padang tv",
+    "source": "raw_images/fakta/FB_IMG_1795928473807.jpg"
+  },
+  {
+    "id": 102,
+    "label": "Fakta",
+    "text": "BLA J ad\n\ndm\n\nANN \n>edung Kopdes Mer : LL el",
+    "source": "raw_images/fakta/FB_IMG_1795928560981.jpg"
+  },
+  {
+    "id": 103,
+    "label": "Fakta",
+    "text": "ni su 03:49 --- 7) ( ) R po 49: GOD)\n1 wu\nir. -\n> di =\nLt ——\nde APE BRR\nLY a Ne\n. 1 a ali f\n7 gh\ny y / eal SN id 1 u\na Clg ‘ XN\n- a foe Ne rx SN i\n\\ {IF ELEC\n\\7 4 RR ML? AP Lu Ly\n- ga, ) h ry as di 3\n= i V hs LE —— Se\nET Fre aa f 4 %\nhit TY \\ J . \nmt 1 L ah, WAN / / \nNS. hx NN 4 ns?\n. “lu na ABS\nOG\nInstagram @CatatanEntrepreneur\nPRIA INI VIRAL KARENA MENGAKU\nMENGIDAP \"UGLYPHOBIA\", TAKUT\nBERTEMU ORANG JELEK DAN\nHANYA MAU BERTEMAN DENGAN\nORANG GOOD LOOKING\n= = pn)",
+    "source": "raw_images/fakta/FB_IMG_1795928657895.jpg"
+  },
+  {
+    "id": 104,
+    "label": "Fakta",
+    "text": ", i MEN\nam Tr\n \nj = si 1 1\nati i OM)\noo. aa 3 ¥ = === ESA 3 1 <4 Za\nSEE — 4 NE Gm\nel] we REEERE 7 KOMPAS.com Gaia\nall Ri\nSEE Polisi Amankan 48 Orang ; :\nol. Terkait Kerusuhan di Rumah\nPelaku Bullying di Malang\n KOMPAS.COM/MIFTAHUL HUDA",
+    "source": "raw_images/fakta/FB_IMG_1795928771527.jpg"
+  },
+  {
+    "id": 105,
+    "label": "Fakta",
+    "text": "- ¥ WW Wb \\ A\nL IV 1 LN\nN SAW\nMAS\n[4 : Y\n1 ? di = Ee”\n [ an wn) om\nwie fi N Ky am.\nWah. 4\nCERDAS \nWANITA KULIT PUTIH BERUSIA 61\nTAHUN MENOLAK TANGAN DARI\nDONOR KULIT HIT4M: \"SAYA\nINGIN TANGAN BERKULIT PUTIH\"",
+    "source": "raw_images/fakta/FB_IMG_1795929932973.jpg"
+  },
+  {
+    "id": 106,
+    "label": "Fakta",
+    "text": "Nr i = A -\n4 KE\n 3 : 4 j - aa Ea\nial, In Th = 2a\nde ar ie, rh =\n- \\ A nN\nTRY\n> YAN is\nNg & WoW\n- om hE\nUSAI MAKAN DAN PELAYAN'BERI TAHU\nTOTALNYA PENGUNJUNG INI MINTA-BARTER\nMAKANAN DENGAN KONTEN, \"KAK AKU\nINI KAN INFLAUNCER MAKANAN 6 RB\nPENGIKUT LOH BOLEH BARTER DONG\"",
+    "source": "raw_images/fakta/FB_IMG_1795930071964.jpg"
+  },
+  {
+    "id": 107,
+    "label": "Fakta",
+    "text": "in v - oe At . — : r :\n—r aa\nyA\n- ! > — Sed A pa\n3 a n >» 5 Bi > Ba\nlu 5 Henna\nA i: Pp” 2) MAA\nwh - - Oam gon Sa Bm 0\n(IIE) Janji 19 Juta Lapangan\nPekerjaan, Gibran: Saya Juga\nNganggur.",
+    "source": "raw_images/fakta/FB_IMG_1795930482408.jpg"
+  },
+  {
+    "id": 108,
+    "label": "Fakta",
+    "text": "aga\n92. SIRWAYS\nTINGGAL DI BANDUNG, SANDY\nWALSH UNGKAP BERAT MENAHAN\nGODAAN BALA BALA\noi",
+    "source": "raw_images/fakta/FB_IMG_1795930651642.jpg"
+  },
+  {
+    "id": 109,
+    "label": "Fakta",
+    "text": "KS J (3\n Suami Dikasih Istri\n! Spek Bidadari tapi *\nSelingkuh Dengan\nCewek Mirip Jkw.\n0\n 0 0 9 OU BN\nCr Kasia ie",
+    "source": "raw_images/fakta/HV3hsTeaIAABQhI.jpg"
+  },
+  {
+    "id": 110,
+    "label": "Fakta",
+    "text": "aa. Sens — — — — = — GT [lz D ADIANCE zTI\n= «00- @fstrellaGallca 0 sena (DT u\nMOOR @ Estrella Gallcla 00 \\\nena ne . / 3 d5 N mNetapp 2riell0w. Unip\naan a ) Siw; NetApp Lenov\n ‘a 71 TIN [i\nTY A ( A 4 = AG) hipol Audi spore ZYN\nletapp Lrielo= A 4 Ba =\nVer TIM 2riello\nipo SN Kr ee IN & ;\n Estrela Goda? Ks rr BG DD SPA etApp Unipol\nay ay was \\ pe.\nae rors 4, [J] \"enaren\nHis A NU oe K\non od\n> N THIS WiLL BE =) TR\n2 RSF MY LAST RACE 23 oy\nIN MOTOGP “Hl SS",
+    "source": "raw_images/fakta/HYH1k2tacAAWCCE.jpg"
+  },
+  {
+    "id": 111,
+    "label": "Fakta",
+    "text": "UTUSAN DAJJAL 2 \n3\npe SY\n1.0 . x\nlly J 36.09\ndin, HEAD TO HEAD GURU GEMBUL vs «ee\n8 IBRA : Mengapa Tuhan Tidak Jela...\nGEMBULIKUM dan guru gembul >240rb 1h\nlalu",
+    "source": "raw_images/fakta/IMG_20261119_163136.jpg"
+  },
+  {
+    "id": 112,
+    "label": "Fakta",
+    "text": "— - fo -—\n 7 / — ab —\nang vi TE AY 2 2\nea 7,\n— - BAG\nNY \\\n- . DPR BENNY HARMAN M4\n\"= 7 TOLAK KORUPTOR\nDIHUKUM MATI: HUKUM\nSEWAJARNYA SAJA\nKORUPTOR JUGA INGIN\nHIDUP",
+    "source": "raw_images/fakta/Screenshot_2026-11-19-15-39-43-676_com.instagram.android-edit.jpg"
+  },
+  {
+    "id": 113,
+    "label": "Fakta",
+    "text": "— yi) - FL\nme - 7 ry “di\n=> SN . PF\ni) ERR ON rq Fr\nA\nClee rey\n<4 0%. 4 AP 3 oo = \\ \nJ A - <r ERA au ni!\n» hy ] i E oil - - A\nJ Ro PAA 4 v h\nLempardadu\nEKSPRESI KIM JONG UN SAAT MELIHAT PATUNG\nDIRINYA BUATAN SENIMAN LOKAL JADI SOROTAN",
+    "source": "raw_images/fakta/Screenshot_2026-11-19-16-09-19-330_com.instagram.android-edit.jpg"
+  },
+  {
+    "id": 114,
+    "label": "Fakta",
+    "text": "i\nIDA ==\naR AR : BS\n\nPON EA\n\noh LR)\nUMP YOGYAKARTA RESMI NAIK\n12,72 PERSEN, BERTAMBAH DARI\nRP2,417 JUTA JADI RP2,725 JUTA\nMULAI BULAN JANUARI.",
+    "source": "raw_images/fakta/Screenshot_2026-11-29-12-31-49-532_com.instagram.android-edit.jpg"
+  }
+]
