@@ -1,0 +1,10 @@
+node_modules/
+.env
+backend/raw_images/*
+!backend/raw_images/hoaks/
+!backend/raw_images/fakta/
+!backend/raw_images/hoaks/.gitkeep
+!backend/raw_images/fakta/.gitkeep
+backend/uploads/*
+!backend/uploads/.gitkeep
+frontend/dist/
