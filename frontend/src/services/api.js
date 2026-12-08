@@ -4,92 +4,64 @@ const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000
 
 const apiClient = axios.create({
   baseURL: API_BASE_URL,
-  timeout: 60000, // 60 detik (mengakomodasi pemrosesan OCR gambar)
+  timeout: 60000,
   headers: {
-    'Content-Type': 'application/json'
-  }
+    'Content-Type': 'application/json',
+  },
 });
 
-// Interceptor tangkap respon error
+apiClient.interceptors.request.use((config) => {
+  const token = localStorage.getItem('token');
+  if (token) {
+    config.headers.Authorization = `Bearer ${token}`;
+  }
+  return config;
+});
+
 apiClient.interceptors.response.use(
   (response) => response,
   (error) => {
-    const customMessage = error.response?.data?.message || error.message || 'Terjadi kesalahan koneksi ke server API.';
-    return Promise.reject(new Error(customMessage));
+    const status = error.response?.status;
+    if (status === 401 && !error.config?.url?.includes('/auth/login')) {
+      localStorage.removeItem('token');
+      localStorage.removeItem('user');
+      if (window.location.pathname !== '/login') {
+        window.location.href = '/login';
+      }
+    }
+    const msg =
+      error.response?.data?.message ||
+      error.message ||
+      'Terjadi kesalahan koneksi ke server API.';
+    return Promise.reject(new Error(msg));
   }
 );
 
-/**
- * Deteksi berita berbasis input teks
- */
-export async function detectNewsText(text) {
-  const response = await apiClient.post('/detect/text', { text });
-  return response.data;
-}
+// Auth
+export const loginUser = (payload) => apiClient.post('/auth/login', payload).then((r) => r.data);
+export const registerUser = (payload) => apiClient.post('/auth/register', payload).then((r) => r.data);
+export const getMe = () => apiClient.get('/auth/me').then((r) => r.data);
 
-/**
- * Deteksi berita berbasis unggahan gambar (OCR)
- */
-export async function detectNewsImage(file) {
-  const formData = new FormData();
-  formData.append('image', file);
+// Deteksi & Riwayat User
+export const detectNews = (teks_berita, metode_input = 'teks') =>
+  apiClient.post('/detect', { teks_berita, metode_input }).then((r) => r.data);
 
-  const response = await apiClient.post('/detect/image', formData, {
-    headers: {
-      'Content-Type': 'multipart/form-data'
-    }
-  });
-  return response.data;
-}
+export const getUserHistory = (idPengguna) =>
+  apiClient.get(`/history/${idPengguna}`).then((r) => r.data);
 
-/**
- * Mengambil metrik evaluasi model (Confusion matrix, akurasi, presisi, recall, F1)
- */
-export async function getModelMetrics() {
-  const response = await apiClient.get('/evaluate');
-  return response.data;
-}
+// Admin
+export const getAdminEvaluation = () => apiClient.get('/admin/evaluate').then((r) => r.data);
+export const retrainModel = () => apiClient.post('/admin/retrain').then((r) => r.data);
 
-/**
- * Mengambil daftar riwayat deteksi dari MySQL
- */
-export async function fetchHistory({ page = 1, limit = 10, filter = 'all', search = '' } = {}) {
-  const response = await apiClient.get('/history', {
-    params: { page, limit, filter, search }
-  });
-  return response.data;
-}
+export const getAdminDataset = (params = {}) =>
+  apiClient.get('/admin/dataset', { params }).then((r) => r.data);
+export const addAdminDataset = (payload) =>
+  apiClient.post('/admin/dataset', payload).then((r) => r.data);
+export const deleteAdminDataset = (id) =>
+  apiClient.delete(`/admin/dataset/${id}`).then((r) => r.data);
 
-/**
- * Mengambil ringkasan statistik riwayat
- */
-export async function fetchHistoryStats() {
-  const response = await apiClient.get('/history/stats');
-  return response.data;
-}
+export const getAdminHistory = () => apiClient.get('/admin/history').then((r) => r.data);
+export const deleteAdminHistory = (idDeteksi) =>
+  apiClient.delete(`/admin/history/${idDeteksi}`).then((r) => r.data);
 
-/**
- * Menghapus satu item riwayat berdasarkan ID
- */
-export async function removeHistoryItem(id) {
-  const response = await apiClient.delete(`/history/${id}`);
-  return response.data;
-}
-
-/**
- * Mengosongkan seluruh riwayat
- */
-export async function removeAllHistory() {
-  const response = await apiClient.delete('/history/all');
-  return response.data;
-}
-
-export default {
-  detectNewsText,
-  detectNewsImage,
-  getModelMetrics,
-  fetchHistory,
-  fetchHistoryStats,
-  removeHistoryItem,
-  removeAllHistory
-};
+export default apiClient;
