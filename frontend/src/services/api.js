@@ -64,4 +64,13 @@ export const getAdminHistory = () => apiClient.get('/admin/history').then((r) =>
 export const deleteAdminHistory = (idDeteksi) =>
   apiClient.delete(`/admin/history/${idDeteksi}`).then((r) => r.data);
 
+export const getAdminUsers = (params = {}) =>
+  apiClient.get('/admin/users', { params }).then((r) => r.data);
+export const createAdminUser = (payload) =>
+  apiClient.post('/admin/users', payload).then((r) => r.data);
+export const updateAdminUserRole = (idPengguna, role) =>
+  apiClient.patch(`/admin/users/${idPengguna}/role`, { role }).then((r) => r.data);
+export const deleteAdminUser = (idPengguna) =>
+  apiClient.delete(`/admin/users/${idPengguna}`).then((r) => r.data);
+
 export default apiClient;

@@ -1,6 +1,7 @@
 import json
 import os
-from flask import Blueprint, request, jsonify
+from flask import Blueprint, request, jsonify, g
+from werkzeug.security import generate_password_hash
 
 from db import get_connection
 from middleware.auth_middleware import admin_required
@@ -140,3 +141,157 @@ def delete_dataset_item(item_id):
 
     _save_dataset(filtered)
     return jsonify({"success": True, "message": "Data latih berhasil dihapus."}), 200
+
+
+@admin_bp.route("/api/admin/users", methods=["GET"])
+@admin_required
+def get_admin_users():
+    search = (request.args.get("search") or "").strip().lower()
+    role_filter = request.args.get("role", "all")
+
+    where_clauses = []
+    params = []
+
+    if role_filter in ("user", "admin"):
+        where_clauses.append("p.role = %s")
+        params.append(role_filter)
+
+    if search:
+        where_clauses.append("(LOWER(p.nama_lengkap) LIKE %s OR LOWER(p.email) LIKE %s)")
+        like_val = f"%{search}%"
+        params.extend([like_val, like_val])
+
+    where_sql = f"WHERE {' AND '.join(where_clauses)}" if where_clauses else ""
+
+    conn = get_connection()
+    try:
+        with conn.cursor() as cursor:
+            cursor.execute(
+                f"""
+                SELECT p.id_pengguna, p.nama_lengkap, p.email, p.role, p.created_at,
+                       COUNT(r.id_deteksi) AS total_deteksi
+                FROM pengguna p
+                LEFT JOIN riwayat_deteksi r ON p.id_pengguna = r.id_pengguna
+                {where_sql}
+                GROUP BY p.id_pengguna, p.nama_lengkap, p.email, p.role, p.created_at
+                ORDER BY p.created_at DESC
+                """,
+                tuple(params),
+            )
+            rows = cursor.fetchall()
+
+        for row in rows:
+            if row.get("created_at"):
+                row["created_at"] = row["created_at"].isoformat()
+            row["total_deteksi"] = int(row.get("total_deteksi") or 0)
+
+        return jsonify({"success": True, "data": rows}), 200
+    except Exception as exc:
+        return jsonify({"success": False, "message": f"Gagal memuat daftar akun: {exc}"}), 500
+    finally:
+        conn.close()
+
+
+@admin_bp.route("/api/admin/users", methods=["POST"])
+@admin_required
+def create_admin_user():
+    body = request.get_json(silent=True) or {}
+    nama_lengkap = (body.get("nama_lengkap") or "").strip()
+    email = (body.get("email") or "").strip().lower()
+    password = body.get("password") or ""
+    role = body.get("role", "user")
+
+    if not nama_lengkap or not email or not password:
+        return jsonify({"success": False, "message": "Nama lengkap, email, dan password wajib diisi."}), 400
+    if len(password) < 6:
+        return jsonify({"success": False, "message": "Password minimal 6 karakter."}), 400
+    if role not in ("user", "admin"):
+        return jsonify({"success": False, "message": "Role harus 'user' atau 'admin'."}), 400
+
+    conn = get_connection()
+    try:
+        with conn.cursor() as cursor:
+            cursor.execute("SELECT id_pengguna FROM pengguna WHERE email = %s", (email,))
+            if cursor.fetchone():
+                return jsonify({"success": False, "message": "Email sudah terdaftar."}), 409
+
+            hashed_pw = generate_password_hash(password)
+            cursor.execute(
+                """
+                INSERT INTO pengguna (nama_lengkap, email, password, role)
+                VALUES (%s, %s, %s, %s)
+                RETURNING id_pengguna, nama_lengkap, email, role, created_at
+                """,
+                (nama_lengkap, email, hashed_pw, role),
+            )
+            created = cursor.fetchone()
+        conn.commit()
+        if created and created.get("created_at"):
+            created["created_at"] = created["created_at"].isoformat()
+
+        return jsonify({
+            "success": True,
+            "message": "Akun pengguna berhasil dibuat.",
+            "data": created,
+        }), 201
+    except Exception as exc:
+        conn.rollback()
+        return jsonify({"success": False, "message": f"Gagal membuat akun: {exc}"}), 500
+    finally:
+        conn.close()
+
+
+@admin_bp.route("/api/admin/users/<int:id_pengguna>/role", methods=["PATCH"])
+@admin_required
+def update_admin_user_role(id_pengguna):
+    if g.current_user.get("id_pengguna") == id_pengguna:
+        return jsonify({"success": False, "message": "Anda tidak dapat mengubah role akun Anda sendiri."}), 400
+
+    body = request.get_json(silent=True) or {}
+    role = body.get("role")
+    if role not in ("user", "admin"):
+        return jsonify({"success": False, "message": "Role harus 'user' atau 'admin'."}), 400
+
+    conn = get_connection()
+    try:
+        with conn.cursor() as cursor:
+            cursor.execute(
+                "UPDATE pengguna SET role = %s WHERE id_pengguna = %s",
+                (role, id_pengguna),
+            )
+            affected = cursor.rowcount
+        conn.commit()
+
+        if affected == 0:
+            return jsonify({"success": False, "message": "Akun pengguna tidak ditemukan."}), 404
+
+        return jsonify({"success": True, "message": f"Role akun berhasil diubah menjadi '{role}'."}), 200
+    except Exception as exc:
+        conn.rollback()
+        return jsonify({"success": False, "message": f"Gagal mengubah role: {exc}"}), 500
+    finally:
+        conn.close()
+
+
+@admin_bp.route("/api/admin/users/<int:id_pengguna>", methods=["DELETE"])
+@admin_required
+def delete_admin_user(id_pengguna):
+    if g.current_user.get("id_pengguna") == id_pengguna:
+        return jsonify({"success": False, "message": "Anda tidak dapat menghapus akun Anda sendiri."}), 400
+
+    conn = get_connection()
+    try:
+        with conn.cursor() as cursor:
+            cursor.execute("DELETE FROM pengguna WHERE id_pengguna = %s", (id_pengguna,))
+            affected = cursor.rowcount
+        conn.commit()
+
+        if affected == 0:
+            return jsonify({"success": False, "message": "Akun pengguna tidak ditemukan."}), 404
+
+        return jsonify({"success": True, "message": "Akun pengguna berhasil dihapus."}), 200
+    except Exception as exc:
+        conn.rollback()
+        return jsonify({"success": False, "message": f"Gagal menghapus akun: {exc}"}), 500
+    finally:
+        conn.close()

@@ -1,7 +1,6 @@
 Flask==3.0.3
 Flask-CORS==4.0.1
-PyMySQL==1.1.1
+psycopg2-binary==2.9.10
 Werkzeug==3.0.3
 PyJWT==2.8.0
 python-dotenv==1.0.1
-cryptography==42.0.8

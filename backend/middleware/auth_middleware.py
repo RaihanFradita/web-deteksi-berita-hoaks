@@ -2,6 +2,7 @@ from functools import wraps
 from flask import request, jsonify, g
 import jwt
 from config import Config
+from db import get_connection
 
 
 def token_required(f):
@@ -30,12 +31,37 @@ def token_required(f):
 
 
 def admin_required(f):
-    """Middleware khusus admin (mengembalikan HTTP 403 jika role bukan 'admin')."""
+    """Middleware admin yang memeriksa role akun terbaru di database."""
     @wraps(f)
     @token_required
     def decorated(*args, **kwargs):
         user = getattr(g, "current_user", {})
-        if user.get("role") != "admin":
+        user_id = user.get("id_pengguna")
+        if not user_id:
+            return jsonify({
+                "success": False,
+                "message": "Akses ditolak. Halaman ini khusus untuk Administrator."
+            }), 403
+
+        conn = None
+        try:
+            conn = get_connection()
+            with conn.cursor() as cursor:
+                cursor.execute(
+                    "SELECT role FROM pengguna WHERE id_pengguna = %s",
+                    (user_id,),
+                )
+                account = cursor.fetchone()
+        except Exception:
+            return jsonify({
+                "success": False,
+                "message": "Tidak dapat memverifikasi hak akses saat ini."
+            }), 503
+        finally:
+            if conn:
+                conn.close()
+
+        if not account or account["role"] != "admin":
             return jsonify({
                 "success": False,
                 "message": "Akses ditolak. Halaman ini khusus untuk Administrator."

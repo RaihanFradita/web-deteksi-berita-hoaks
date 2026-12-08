@@ -78,10 +78,12 @@ def detect_news():
                 INSERT INTO riwayat_deteksi
                     (id_pengguna, teks_berita, metode_input, hasil_klasifikasi, probabilitas_hoaks, probabilitas_fakta)
                 VALUES (%s, %s, %s, %s, %s, %s)
+                RETURNING id_deteksi
                 """,
                 (id_pengguna, teks_berita, metode_input, hasil_klasifikasi, prob_hoaks, prob_fakta),
             )
-            saved_id = cursor.lastrowid
+            row = cursor.fetchone()
+            saved_id = row["id_deteksi"] if row else None
         conn.commit()
     except Exception as exc:
         conn.rollback()
